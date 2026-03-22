@@ -1,0 +1,87 @@
+body{
+    display: flex; 
+    margin: 0;
+   font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.sidebar{
+    width: 250px;
+    height: 100vh;
+    padding-top: 15px;
+    background-color: rgb(58, 86, 211);
+}
+.sidebar ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.sidebar li{
+    margin: 8px 10px;
+}
+.sidebar a {
+  display: flex;
+  padding: 12px 20px;
+  color: #e0e6f0;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s; /* mượt */
+}
+
+/* HOVER */
+.sidebar a:hover {
+  background: white;   /* nền trắng */
+  color: black;        /* chữ đen */
+}
+/* MŨI TÊN */
+.arrow {
+   margin-left: auto;
+}
+.sidebar a i {
+  width: 25px;
+  text-align: center;
+  margin-right: 10px;
+}
+.logo {
+  text-align: center;   /* căn giữa */
+  padding: 20px 0;
+}
+
+/* ẢNH LOGO */
+.logo img {
+  width: 80%;
+  max-width: 120px;
+}
+/* HEADER */
+.header {
+  height: 60px;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: flex-start; /* đẩy sang phải */
+  align-items: center;
+  padding: 0 20px;
+}
+/* phần bên phải */
+.main {
+  flex: 1;
+}
+/* BUTTON */
+.login {
+  background: white;
+  border: 1px solid red;
+  color: red;
+  padding: 6px 12px;
+  margin-right: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+/* phần bên phải */
+
+.register {
+  background: white;
+  border: 1px solid red;
+  color: red;
+  padding: 6px 12px;
+  margin-right: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+}
